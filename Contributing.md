@@ -1,5 +1,3 @@
-# Contributing
-
 **Thank you** for taking the time to contribute to this repository!
 
 If you need basic guidance on how to use GitHub (or even a refresher), GitHub makes some nice [guides](https://guides.github.com/) available:
